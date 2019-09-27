@@ -1,4 +1,4 @@
-<tr><th><h2>Users</h2></th></tr>
+## Users
 <table>
   <tr>
     <th>Column name</th>
@@ -49,7 +49,7 @@
 
 ***
 
-<tr><th><h2>Collections</h2></th></tr>
+## Collections
 
 <table>
   <tr>
@@ -80,7 +80,7 @@
 
 ***
 
-<tr><th><h2>Boards</h2></th></tr>
+## Boards
 
 <table>
   <tr>
@@ -122,7 +122,7 @@
 
 ***
 
-<tr><th><h2>Board Columns</h2></th></tr>
+## Board Columns
 
 <table>
   <tr>
@@ -157,7 +157,7 @@
 
 ***
 
-<tr><th><h2>Cards</h2></th></tr>
+## Cards
 
 <table>
   <tr>
@@ -219,7 +219,7 @@
 
 ***
 
-<tr><th><h2>Tags</h2></th></tr>
+## Tags
 
 <table>
   <tr>
@@ -254,7 +254,7 @@
 
 ***
 
-<tr><th><h2>Comments</h2></th></tr>
+## Comments
 
 <table>
   <tr>
@@ -291,7 +291,7 @@
 
 ***
 
-<tr><th><h2>Members</h2></th></tr>
+## Members
 
 <table>
   <tr>
