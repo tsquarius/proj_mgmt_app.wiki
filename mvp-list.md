@@ -7,9 +7,11 @@ This is a project management tool that allows users to organize & assign tasks, 
 ### 2. Collection/Boards/Cards - 10/7/19
 -- Create/edit/delete collections, boards, board columns, cards
 -- Drag and drop functionality enabled for cards
--- 10/9/19 added card details modal
+-- Added card details modal - 10/9/19
+-- Added color coding cards - 10/10/19
 
 ### 3. Comments/Tags
+-- Comment functionality - 10/10/19
 
 ### 4. Project Members
 
