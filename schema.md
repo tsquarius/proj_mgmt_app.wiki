@@ -310,12 +310,7 @@
     <td>not null, foreign key, index</td>
   </tr>
   <tr>
-    <td>association_type</td>
-    <td>string</td>
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>association_id</td>
+    <td>collection_id</td>
     <td>integer</td>
     <td>not null, foreign key, index</td>
   </tr>
