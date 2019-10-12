@@ -322,5 +322,5 @@
 </table>
 
 * `member_id` references `users`
-* `association_id` is a polymorphic reference to `collections`, `boards`, `board_columns`, `cards`
-* index on `[:member_id, :association_id, :association_type], unique: true`
+* `collection_id` is a reference to `collections`
+* index on `[:member_id, :collection_id], unique: true`
