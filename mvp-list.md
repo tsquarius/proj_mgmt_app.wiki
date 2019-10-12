@@ -12,6 +12,7 @@ This is a project management tool that allows users to organize & assign tasks, 
 
 ### 3. Comments/Tags
 * Comment functionality - 10/10/19
+* Tag functionality w/ colors - 10/11/19
 
 ### 4. Project Members
 
