@@ -10,7 +10,7 @@ This is a project management tool that allows users to organize & assign tasks, 
 * Added card details modal - 10/9/19
 * Added color coding cards - 10/10/19
 
-### 3. Comments/Tags
+### 3. Comments/Tags - 10/11/19
 * Comment functionality - 10/10/19
 * Tag functionality w/ colors - 10/11/19
 
