@@ -17,8 +17,8 @@ This is a project management tool that allows users to organize & assign tasks, 
 ### 4. Project Members - 10/13/19
 * Add members to your collections
 
-### 5. Summarized views
-* Added a home page view 10/15/19
+### 5. Summarized views - 10/15/19
+* Added a home page view
 
 ### 6. Filters
 
