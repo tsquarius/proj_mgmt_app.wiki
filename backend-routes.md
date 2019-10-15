@@ -34,7 +34,7 @@
 * `DELETE /api/board_columns/:id` - delete a specific board column
 
 ### `cards`
-* `GET /api/cards` - retrieve all cards
+* `GET /api/cards` - retrieve all cards with due dates for the current user
 * `GET /api/cards/:id` - retrieve a specific card
 * `PATCH /api/cards/:id` - edit a specific card
 * `DELETE /api/cards/:id` - delete a specific card
