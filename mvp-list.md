@@ -24,5 +24,5 @@ This is a project management tool that allows users to organize & assign tasks, 
 
 ### 7. Production README
 
-BONUS
+### BONUS
 * Added mobile accessibility 10/20/19
