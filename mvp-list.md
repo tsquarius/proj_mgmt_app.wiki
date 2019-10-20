@@ -20,6 +20,9 @@ This is a project management tool that allows users to organize & assign tasks, 
 ### 5. Summarized views - 10/15/19
 * Added a home page view
 
-### 6. Filters
+### 6. Filters - 10/18/19
 
 ### 7. Production README
+
+BONUS
+* Added mobile accessibility 10/20/19
